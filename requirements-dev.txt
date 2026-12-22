@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+jupyterlab>=4
+nbconvert>=7

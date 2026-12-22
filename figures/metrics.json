@@ -1,0 +1,69 @@
+{
+  "offers": 224674,
+  "weights": {
+    "Sales and discount points": 0.05,
+    "Sales per view and discount points": 0.1
+  },
+  "sales_per_1000_visits": {
+    "Highest discount": 1308.159511816232,
+    "Best sellers, whole country": 1551.0323774335877,
+    "Best sellers in the area": 2084.0623410322883,
+    "Sales per view": 2016.8595754908476,
+    "Sales and discount points": 2286.7213861722976,
+    "Sales per view and discount points": 2261.9588065819116,
+    "Trained model": 2460.6776357154777,
+    "Trained model, ignores views": 2266.5404617095573,
+    "Best possible": 2712.594154148185
+  },
+  "share_of_best_possible": {
+    "Highest discount": 0.48225404814640366,
+    "Best sellers, whole country": 0.5717893239066743,
+    "Best sellers in the area": 0.7682912454283933,
+    "Sales per view": 0.7435168922732514,
+    "Sales and discount points": 0.8430016641727884,
+    "Sales per view and discount points": 0.8338729194423915,
+    "Trained model": 0.9071307744111042,
+    "Trained model, ignores views": 0.8355619502620735,
+    "Best possible": 1.0
+  },
+  "model_vs_points": {
+    "percent": 7.607234121090833,
+    "interval": [
+      6.116485850485751,
+      9.283388424250253
+    ],
+    "areas_better": 55
+  },
+  "model_vs_view_points": {
+    "percent": 8.785254114943598,
+    "interval": [
+      7.573585115199907,
+      9.989774891292356
+    ],
+    "areas_better": 58
+  },
+  "model_vs_ignoring_views": {
+    "percent": 8.565352231104262,
+    "interval": [
+      7.41808761528956,
+      9.697848434291453
+    ],
+    "areas_better": 60
+  },
+  "importance": {
+    "area_rate": 0.5329999923706055,
+    "country_rate": 0.10700000077486038,
+    "category_rate": 0.17599999904632568,
+    "discount": 0.12099999934434891,
+    "price": 0.00800000037997961,
+    "vendors": 0.017999999225139618,
+    "category": 0.014000000432133675,
+    "past_discount": 0.024000000208616257
+  },
+  "can_be_ordered": {
+    "1": 1.0,
+    "4": 0.9495039682539682,
+    "12": 0.8654737103174603,
+    "24": 0.8028621031746032
+  }
+}
