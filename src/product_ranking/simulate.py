@@ -23,6 +23,7 @@ class Market:
     appeal: np.ndarray  # week x area x product: true chance that a viewer buys. Models never see this.
     views: np.ndarray  # week x area x product
     sales: np.ndarray  # week x area x product
+    reaction: np.ndarray  # product: how strongly a discount raises the appeal. Models never see this.
 
 
 def seen_at(position: np.ndarray) -> np.ndarray:
@@ -67,4 +68,4 @@ def simulate(seed: int = 5) -> Market:
         sales[week] = rng.poisson(views[week] * appeal[week])
         score = sales[max(0, week - 1):week + 1].sum(axis=0) + 0.01 * rng.random((AREAS, PRODUCTS))
     return Market(vendor_area, category, kind, rng.lognormal(1.0, 0.6, PRODUCTS).round(2), offered,
-                  discount.astype(np.float32), in_stock, visits, appeal, views, sales)
+                  discount.astype(np.float32), in_stock, visits, appeal, views, sales, reaction)

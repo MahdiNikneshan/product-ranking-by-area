@@ -8,6 +8,7 @@ setup:
 
 run:
 	$(PYTHON) -m product_ranking.run
+	$(PYTHON) -m product_ranking.money
 
 test:
 	$(PYTHON) -m pytest
